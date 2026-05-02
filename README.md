@@ -1,5 +1,14 @@
-## Hi there 👋
+Hi, I’m currently learning cybersecurity and building small projects to understand security concepts practically.
 
+Projects so far:
+- Password Strength Checker (Python)
+
+I’m currently working on:
+- Network security basics
+- Python for cybersecurity
+
+Goal:
+To build strong practical skills in cybersecurity and secure software development.
 <!--
 **nancy-01-lab/nancy-01-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
